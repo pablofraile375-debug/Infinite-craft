@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Craft</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Emoji Craft ♾️</h1>
+      <div class="topbar-actions">
+        <button id="reset-button" type="button">Reiniciar progreso</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="elements-panel">
+        <h2>Elementos descubiertos</h2>
+        <p class="hint">Arrastra un emoji al tablero. Si juntas 2 iguales, evoluciona.</p>
+        <div id="elements-list" class="elements-list" aria-label="Lista de elementos"></div>
+      </aside>
+
+      <section class="board-panel">
+        <div id="board" class="board" aria-label="Tablero de juego"></div>
+      </section>
+    </main>
+
+    <template id="element-template">
+      <button class="element-pill" type="button"></button>
+    </template>
+
+    <template id="instance-template">
+      <div class="emoji-instance" role="img" aria-label="emoji"></div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
